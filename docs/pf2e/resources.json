@@ -1,0 +1,940 @@
+{
+  "resources": [
+    {
+      "id": "feat_ceremony_of_knowledge__lome_",
+      "name": "Ceremony of Knowledge",
+      "path": "resources/feat_ceremony_of_knowledge_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_watchful_gaze__lome_",
+      "name": "Watchful Gaze",
+      "path": "resources/feat_watchful_gaze_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mamlambo__lome_",
+      "name": "Mamlambo",
+      "path": "resources/monster_mamlambo_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "rite_of_light__lome_",
+      "name": "Rite of Light",
+      "path": "resources/heritage_rite_of_light_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "conrasu__lome_",
+      "name": "Conrasu",
+      "path": "resources/ancestry_conrasu_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_right_hand_blood__lome_",
+      "name": "Right-hand Blood",
+      "path": "resources/feat_right_hand_blood_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_demonbane_warrior__lome_",
+      "name": "Demonbane Warrior",
+      "path": "resources/feat_demonbane_warrior_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_protective_claws__lome_",
+      "name": "Protective Claws",
+      "path": "resources/feat_protective_claws_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "venomous_anadi__lome_",
+      "name": "Venomous Anadi",
+      "path": "resources/heritage_venomous_anadi_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "vicious_goloma__lome_",
+      "name": "Vicious Goloma",
+      "path": "resources/heritage_vicious_goloma_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_web_walker__lome_",
+      "name": "Web Walker",
+      "path": "resources/feat_web_walker_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "stonestep_shisk__lome_",
+      "name": "Stonestep Shisk",
+      "path": "resources/heritage_stonestep_shisk_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_conrasu_weapon_familiarity__lome_",
+      "name": "Conrasu Weapon Familiarity",
+      "path": "resources/feat_conrasu_weapon_familiarity_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_none_shall_know__lome_",
+      "name": "None Shall Know",
+      "path": "resources/feat_none_shall_know_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grippli_lore__lome_",
+      "name": "Grippli Lore",
+      "path": "resources/feat_grippli_lore_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "biloko_warrior__lome_",
+      "name": "Biloko Warrior",
+      "path": "resources/monster_biloko_warrior_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_ambush_awareness__lome_",
+      "name": "Ambush Awareness",
+      "path": "resources/feat_ambush_awareness_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "grootslang__lome_",
+      "name": "Grootslang",
+      "path": "resources/monster_grootslang_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "si_goluo__lome_",
+      "name": "Sié Goluo",
+      "path": "resources/monster_sié_goluo_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "snaring_anadi__lome_",
+      "name": "Snaring Anadi",
+      "path": "resources/heritage_snaring_anadi_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "anadi_hunter__lome_",
+      "name": "Anadi Hunter",
+      "path": "resources/monster_anadi_hunter_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_see_the_unseen__lome_",
+      "name": "See the Unseen",
+      "path": "resources/feat_see_the_unseen_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_long_tongue__lome_",
+      "name": "Long Tongue",
+      "path": "resources/feat_long_tongue_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grippli_weapon_familiarity__lome_",
+      "name": "Grippli Weapon Familiarity",
+      "path": "resources/feat_grippli_weapon_familiarity_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ceremony_of_growth__lome_",
+      "name": "Ceremony of Growth",
+      "path": "resources/feat_ceremony_of_growth_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_skittertalk__lome_",
+      "name": "Skittertalk",
+      "path": "resources/feat_skittertalk_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grippli_glide__lome_",
+      "name": "Grippli Glide",
+      "path": "resources/feat_grippli_glide_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_webslinger__lome_",
+      "name": "Webslinger",
+      "path": "resources/feat_webslinger_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grippli_weapon_innovator__lome_",
+      "name": "Grippli Weapon Innovator",
+      "path": "resources/feat_grippli_weapon_innovator_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_conrasu_lore__lome_",
+      "name": "Conrasu Lore",
+      "path": "resources/feat_conrasu_lore_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "luhar__lome_",
+      "name": "Luhar",
+      "path": "resources/deity_luhar_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_tongue_tether__lome_",
+      "name": "Tongue Tether",
+      "path": "resources/feat_tongue_tether_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_anadi_lore__lome_",
+      "name": "Anadi Lore",
+      "path": "resources/feat_anadi_lore_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "knonna__lome_",
+      "name": "K'nonna",
+      "path": "resources/monster_k_nonna_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "charau_ka_acolyte_of_angazhan__lome_",
+      "name": "Charau-ka Acolyte Of Angazhan",
+      "path": "resources/monster_charau_ka_acolyte_of_angazhan_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_laughing_gnoll__lome_",
+      "name": "Laughing Gnoll",
+      "path": "resources/feat_laughing_gnoll_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_fountain_of_secrets__lome_",
+      "name": "Fountain of Secrets",
+      "path": "resources/feat_fountain_of_secrets_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shisk__lome_",
+      "name": "Shisk",
+      "path": "resources/ancestry_shisk_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "quillcoat_shisk__lome_",
+      "name": "Quillcoat Shisk",
+      "path": "resources/heritage_quillcoat_shisk_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "gnoll__lome_",
+      "name": "Gnoll",
+      "path": "resources/ancestry_gnoll_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_demonblood_frenzy__lome_",
+      "name": "Demonblood Frenzy",
+      "path": "resources/feat_demonblood_frenzy_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ant_gnoll__lome_",
+      "name": "Ant Gnoll",
+      "path": "resources/heritage_ant_gnoll_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_bristle__lome_",
+      "name": "Bristle",
+      "path": "resources/feat_bristle_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "uvuko__lome_",
+      "name": "Uvuko",
+      "path": "resources/deity_uvuko_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "oath_of_the_devoted__lome_",
+      "name": "Oath of the Devoted",
+      "path": "resources/item_oath_of_the_devoted_lome.rpg",
+      "updated_at": "2026-04-20T18:19:34.064745+00:00"
+    },
+    {
+      "id": "great_gnoll__lome_",
+      "name": "Great Gnoll",
+      "path": "resources/heritage_great_gnoll_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_web_weaver__lome_",
+      "name": "Web Weaver",
+      "path": "resources/feat_web_weaver_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hunter_s_defense__lome_",
+      "name": "Hunter's Defense",
+      "path": "resources/feat_hunter_s_defense_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "genealogy_mask__lome_",
+      "name": "Genealogy Mask",
+      "path": "resources/item_genealogy_mask_lome.rpg",
+      "updated_at": "2026-04-20T18:19:34.064224+00:00"
+    },
+    {
+      "id": "adaptive_anadi__lome_",
+      "name": "Adaptive Anadi",
+      "path": "resources/heritage_adaptive_anadi_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_inured_to_the_heat__lome_",
+      "name": "Inured To the Heat",
+      "path": "resources/feat_inured_to_the_heat_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "goloma__lome_",
+      "name": "Goloma",
+      "path": "resources/ancestry_goloma_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_renewing_quills__lome_",
+      "name": "Renewing Quills",
+      "path": "resources/feat_renewing_quills_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_catch_the_details__lome_",
+      "name": "Catch the Details",
+      "path": "resources/feat_catch_the_details_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sensitive_nose__lome_",
+      "name": "Sensitive Nose",
+      "path": "resources/feat_sensitive_nose_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hyena_familiar__lome_",
+      "name": "Hyena Familiar",
+      "path": "resources/feat_hyena_familiar_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_goloma_courage__lome_",
+      "name": "Goloma Courage",
+      "path": "resources/feat_goloma_courage_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rite_of_reinforcement__lome_",
+      "name": "Rite of Reinforcement",
+      "path": "resources/heritage_rite_of_reinforcement_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_jungle_strider__lome_",
+      "name": "Jungle Strider",
+      "path": "resources/feat_jungle_strider_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spellkeeper_shisk__lome_",
+      "name": "Spellkeeper Shisk",
+      "path": "resources/heritage_spellkeeper_shisk_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_arcane_sight__lome_",
+      "name": "Arcane Sight",
+      "path": "resources/feat_arcane_sight_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_friendform__lome_",
+      "name": "Friendform",
+      "path": "resources/feat_friendform_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pack_stalker__lome_",
+      "name": "Pack Stalker",
+      "path": "resources/feat_pack_stalker_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_spine_stabber__lome_",
+      "name": "Spine Stabber",
+      "path": "resources/feat_spine_stabber_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "jahan_waystone__lome_",
+      "name": "Jahan Waystone",
+      "path": "resources/item_jahan_waystone_lome.rpg",
+      "updated_at": "2026-04-20T18:19:34.064463+00:00"
+    },
+    {
+      "id": "adanye__lome_",
+      "name": "Adanye",
+      "path": "resources/deity_adanye_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "rite_of_invocation__lome_",
+      "name": "Rite of Invocation",
+      "path": "resources/heritage_rite_of_invocation_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "poisonhide_grippli__lome_",
+      "name": "Poisonhide Grippli",
+      "path": "resources/heritage_poisonhide_grippli_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "zinba__lome_",
+      "name": "Zinba",
+      "path": "resources/monster_zinba_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_absorb_toxin__lome_",
+      "name": "Absorb Toxin",
+      "path": "resources/feat_absorb_toxin_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_defensive_instincts__lome_",
+      "name": "Defensive Instincts",
+      "path": "resources/feat_defensive_instincts_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ceremony_of_aeon_s_guidance__lome_",
+      "name": "Ceremony of Aeon's Guidance",
+      "path": "resources/feat_ceremony_of_aeon_s_guidance_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_piercing_quills__lome_",
+      "name": "Piercing Quills",
+      "path": "resources/feat_piercing_quills_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pack_hunter__lome_",
+      "name": "Pack Hunter",
+      "path": "resources/feat_pack_hunter_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spindly_anadi__lome_",
+      "name": "Spindly Anadi",
+      "path": "resources/heritage_spindly_anadi_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "eloko__lome_",
+      "name": "Eloko",
+      "path": "resources/monster_eloko_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_ceremony_of_the_strengthened_hand__lome_",
+      "name": "Ceremony of the Strengthened Hand",
+      "path": "resources/feat_ceremony_of_the_strengthened_hand_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_studious_adept__lome_",
+      "name": "Studious Adept",
+      "path": "resources/feat_studious_adept_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rite_of_passage__lome_",
+      "name": "Rite of Passage",
+      "path": "resources/heritage_rite_of_passage_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_tenacious_net__lome_",
+      "name": "Tenacious Net",
+      "path": "resources/feat_tenacious_net_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_crunch__lome_",
+      "name": "Crunch",
+      "path": "resources/feat_crunch_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_true_gaze__lome_",
+      "name": "True Gaze",
+      "path": "resources/feat_true_gaze_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hunter_s_fangs__lome_",
+      "name": "Hunter's Fangs",
+      "path": "resources/feat_hunter_s_fangs_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dig_up_secrets__lome_",
+      "name": "Dig Up Secrets",
+      "path": "resources/feat_dig_up_secrets_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_studious_magic__lome_",
+      "name": "Studious Magic",
+      "path": "resources/feat_studious_magic_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_eidetic_ear__lome_",
+      "name": "Eidetic Ear",
+      "path": "resources/feat_eidetic_ear_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "anadi_sage__lome_",
+      "name": "Anadi Sage",
+      "path": "resources/monster_anadi_sage_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_conrasu_weapon_expertise__lome_",
+      "name": "Conrasu Weapon Expertise",
+      "path": "resources/feat_conrasu_weapon_expertise_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "insightful_goloma__lome_",
+      "name": "Insightful Goloma",
+      "path": "resources/heritage_insightful_goloma_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "solar_ibis__lome_",
+      "name": "Solar Ibis",
+      "path": "resources/monster_solar_ibis_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "charau_ka_warrior__lome_",
+      "name": "Charau-ka Warrior",
+      "path": "resources/monster_charau_ka_warrior_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_gnoll_weapon_practicality__lome_",
+      "name": "Gnoll Weapon Practicality",
+      "path": "resources/feat_gnoll_weapon_practicality_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "karina__lome_",
+      "name": "Karina",
+      "path": "resources/monster_karina_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "aigamuxa__lome_",
+      "name": "Aigamuxa",
+      "path": "resources/monster_aigamuxa_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_ceremony_of_the_evened_hand__lome_",
+      "name": "Ceremony of the Evened Hand",
+      "path": "resources/feat_ceremony_of_the_evened_hand_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "frightful_goloma__lome_",
+      "name": "Frightful Goloma",
+      "path": "resources/heritage_frightful_goloma_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "kalekot__lome_",
+      "name": "Kalekot",
+      "path": "resources/deity_kalekot_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "stickytoe_grippli__lome_",
+      "name": "Stickytoe Grippli",
+      "path": "resources/heritage_stickytoe_grippli_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_ceremony_of_aeon_s_shield__lome_",
+      "name": "Ceremony of Aeon's Shield",
+      "path": "resources/feat_ceremony_of_aeon_s_shield_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_web_hunter__lome_",
+      "name": "Web Hunter",
+      "path": "resources/feat_web_hunter_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lome",
+      "name": "source_lome",
+      "path": "resources/source_source_lome.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "lubaiko__lome_",
+      "name": "Lubaiko",
+      "path": "resources/deity_lubaiko_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_quill_spray__lome_",
+      "name": "Quill Spray",
+      "path": "resources/feat_quill_spray_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "anadi_elder__lome_",
+      "name": "Anadi Elder",
+      "path": "resources/monster_anadi_elder_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "maliadi__lome_",
+      "name": "Maliadi",
+      "path": "resources/monster_maliadi_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_distant_cackle__lome_",
+      "name": "Distant Cackle",
+      "path": "resources/feat_distant_cackle_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "asanbosam__lome_",
+      "name": "Asanbosam",
+      "path": "resources/monster_asanbosam_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_ceremony_of_fortification__lome_",
+      "name": "Ceremony of Fortification",
+      "path": "resources/feat_ceremony_of_fortification_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "snaptongue_grippli__lome_",
+      "name": "Snaptongue Grippli",
+      "path": "resources/heritage_snaptongue_grippli_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "grippli__lome_",
+      "name": "Grippli",
+      "path": "resources/ancestry_grippli_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_bone_rider__lome_",
+      "name": "Bone Rider",
+      "path": "resources/feat_bone_rider_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ceremony_of_protection__lome_",
+      "name": "Ceremony of Protection",
+      "path": "resources/feat_ceremony_of_protection_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ceremony_of_sunlight__lome_",
+      "name": "Ceremony of Sunlight",
+      "path": "resources/feat_ceremony_of_sunlight_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sweetbreath_gnoll__lome_",
+      "name": "Sweetbreath Gnoll",
+      "path": "resources/heritage_sweetbreath_gnoll_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_shisk_lore__lome_",
+      "name": "Shisk Lore",
+      "path": "resources/feat_shisk_lore_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_secret_eyes__lome_",
+      "name": "Secret Eyes",
+      "path": "resources/feat_secret_eyes_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reassuring_presence__lome_",
+      "name": "Reassuring Presence",
+      "path": "resources/feat_reassuring_presence_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tlehar__lome_",
+      "name": "Tlehar",
+      "path": "resources/deity_tlehar_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "polychromatic_anadi__lome_",
+      "name": "Polychromatic Anadi",
+      "path": "resources/heritage_polychromatic_anadi_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_goloma_lore__lome_",
+      "name": "Goloma Lore",
+      "path": "resources/feat_goloma_lore_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_nocturnal_grippli__lome_",
+      "name": "Nocturnal Grippli",
+      "path": "resources/feat_nocturnal_grippli_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ceremony_of_sun_s_gift__lome_",
+      "name": "Ceremony of Sun's Gift",
+      "path": "resources/feat_ceremony_of_sun_s_gift_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_conrasu_weapon_understanding__lome_",
+      "name": "Conrasu Weapon Understanding",
+      "path": "resources/feat_conrasu_weapon_understanding_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ancestor_s_rage__lome_",
+      "name": "Ancestor's Rage",
+      "path": "resources/feat_ancestor_s_rage_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "farsight_goloma__lome_",
+      "name": "Farsight Goloma",
+      "path": "resources/heritage_farsight_goloma_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_grandmother_s_wisdom__lome_",
+      "name": "Grandmother's Wisdom",
+      "path": "resources/feat_grandmother_s_wisdom_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mazludeh__lome_",
+      "name": "Mazludeh",
+      "path": "resources/deity_mazludeh_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_grippli_weapon_expertise__lome_",
+      "name": "Grippli Weapon Expertise",
+      "path": "resources/feat_grippli_weapon_expertise_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "stronggut_shisk__lome_",
+      "name": "Stronggut Shisk",
+      "path": "resources/heritage_stronggut_shisk_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_ricocheting_leap__lome_",
+      "name": "Ricocheting Leap",
+      "path": "resources/feat_ricocheting_leap_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "charau_ka_butcher__lome_",
+      "name": "Charau-ka Butcher",
+      "path": "resources/monster_charau_ka_butcher_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_gnoll_lore__lome_",
+      "name": "Gnoll Lore",
+      "path": "resources/feat_gnoll_lore_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lorekeeper_shisk__lome_",
+      "name": "Lorekeeper Shisk",
+      "path": "resources/heritage_lorekeeper_shisk_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_constant_gaze__lome_",
+      "name": "Constant Gaze",
+      "path": "resources/feat_constant_gaze_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "chohar__lome_",
+      "name": "Chohar",
+      "path": "resources/deity_chohar_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "biloko_veteran__lome_",
+      "name": "Biloko Veteran",
+      "path": "resources/monster_biloko_veteran_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "balumbdar__lome_",
+      "name": "Balumbdar",
+      "path": "resources/deity_balumbdar_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_gnoll_weapon_familiarity__lome_",
+      "name": "Gnoll Weapon Familiarity",
+      "path": "resources/feat_gnoll_weapon_familiarity_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_strand_strider__lome_",
+      "name": "Strand Strider",
+      "path": "resources/feat_strand_strider_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hybrid_shape__lome_",
+      "name": "Hybrid Shape",
+      "path": "resources/feat_hybrid_shape_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_delver__lome_",
+      "name": "Delver",
+      "path": "resources/feat_delver_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kaava_stalker__lome_",
+      "name": "Kaava Stalker",
+      "path": "resources/monster_kaava_stalker_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "rompo__lome_",
+      "name": "Rompo",
+      "path": "resources/monster_rompo_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "feat_envenomed_edge__lome_",
+      "name": "Envenomed Edge",
+      "path": "resources/feat_envenomed_edge_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pygmy_kaava__lome_",
+      "name": "Pygmy Kaava",
+      "path": "resources/monster_pygmy_kaava_lome.rpg",
+      "updated_at": "2026-04-15T14:13:06.812232"
+    },
+    {
+      "id": "rite_of_knowing__lome_",
+      "name": "Rite of Knowing",
+      "path": "resources/heritage_rite_of_knowing_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "anadi__lome_",
+      "name": "Anadi",
+      "path": "resources/ancestry_anadi_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "witch_gnoll__lome_",
+      "name": "Witch Gnoll",
+      "path": "resources/heritage_witch_gnoll_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_gnoll_weapon_expertise__lome_",
+      "name": "Gnoll Weapon Expertise",
+      "path": "resources/feat_gnoll_weapon_expertise_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_spelunker__lome_",
+      "name": "Spelunker",
+      "path": "resources/feat_spelunker_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vigilant_goloma__lome_",
+      "name": "Vigilant Goloma",
+      "path": "resources/heritage_vigilant_goloma_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_pierce_the_darkness__lome_",
+      "name": "Pierce the Darkness",
+      "path": "resources/feat_pierce_the_darkness_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kitmu__lome_",
+      "name": "Kitmu",
+      "path": "resources/deity_kitmu_lome.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_breath_like_honey__lome_",
+      "name": "Breath Like Honey",
+      "path": "resources/feat_breath_like_honey_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "windweb_grippli__lome_",
+      "name": "Windweb Grippli",
+      "path": "resources/heritage_windweb_grippli_lome.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_disorienting_venom__lome_",
+      "name": "Disorienting Venom",
+      "path": "resources/feat_disorienting_venom_lome.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}
